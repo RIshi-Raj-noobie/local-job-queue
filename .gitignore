@@ -1,0 +1,25 @@
+﻿# Local agent rules (never commit)
+GEMINI.md
+.agents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & secrets
+.env
+
+# Data & outputs
+data/raw/*.csv
+data/processed/
+reports/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
