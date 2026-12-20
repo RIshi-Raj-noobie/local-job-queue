@@ -1,5 +1,7 @@
 # Local Job Queue
 
+[![CI](https://github.com/RIshi-Raj-noobie/local-job-queue/actions/workflows/ci.yml/badge.svg)](https://github.com/RIshi-Raj-noobie/local-job-queue/actions/workflows/ci.yml)
+
 A distributed, locally runnable job queue built with FastAPI, Redis, PostgreSQL, Prometheus, and Grafana. It handles concurrent CSV processing jobs with exponential backoff retries, a dead-letter queue (DLQ), and real-time queue metrics.
 
 ## Architecture
